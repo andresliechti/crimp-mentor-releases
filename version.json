@@ -1,6 +1,6 @@
 {
- "build": 42,
- "date": "2026-11-25",
+ "build": 43,
+ "date": "2026-11-28",
  "apk": "https://github.com/andresliechti/crimp-mentor-releases/raw/main/crimp-mentor.apk",
- "notes": "Build 42: Body always 2 sets per exercise (Shoulder care 2 rounds), also at the start \u2013 the phase only sets how many reps you keep in reserve. A 3rd set stays optional with + on the programme card."
+ "notes": "Build 43: a check pull above your max now shows on Today («Check pull above your max … a max test would likely set a new max») and in History; an old low check pull no longer sticks. Comparison «Best» picks the strongest session on the same hands (by force for capacity and strength), and the change tiles compare the same hands."
 }
