@@ -1,6 +1,6 @@
 {
- "build": 43,
+ "build": 44,
  "date": "2026-11-28",
  "apk": "https://github.com/andresliechti/crimp-mentor-releases/raw/main/crimp-mentor.apk",
- "notes": "Build 43: a check pull above your max now shows on Today («Check pull above your max … a max test would likely set a new max») and in History; an old low check pull no longer sticks. Comparison «Best» picks the strongest session on the same hands (by force for capacity and strength), and the change tiles compare the same hands."
+ "notes": "Build 44: the check-pull note on Today shows the measured values (L 47.1 / R 44.9 kg on 28.11.) and comes from your newest check pull straight after the update – the old note of 22.11. is gone. Nothing in your records is changed."
 }
