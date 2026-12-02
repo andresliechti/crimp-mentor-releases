@@ -1,6 +1,6 @@
 {
- "build": 45,
- "date": "2026-12-01",
+ "build": 46,
+ "date": "2026-12-02",
  "apk": "https://github.com/andresliechti/crimp-mentor-releases/raw/main/crimp-mentor.apk",
- "notes": "Build 45: Settings tidied – every row the same height with a clear icon and its current value, no «?» in the titles (a «More in Help» link instead), switches on the right, choices under their label. No live curve anywhere during training any more. Help has a new «Exercises» section first: every pull (Tindeq one/both hands, block, hangboard/Entralpi, the four kinds of pull) and every Body exercise step by step with pictures. Stale and one-person texts removed, unused code cleaned up."
+ "notes": "Build 46: Help built like Settings – two groups (Exercises · How the app works), every topic and exercise a row that opens in place, no swipe cards. New first row «Before you start». All exercise pictures redrawn as chalk on granite: calmer lines, clearer equipment, poses checked step by step."
 }
