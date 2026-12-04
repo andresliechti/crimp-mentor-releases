@@ -1,6 +1,6 @@
 {
- "build": 49,
+ "build": 50,
  "date": "2026-12-04",
  "apk": "https://github.com/andresliechti/crimp-mentor-releases/raw/main/crimp-mentor.apk",
- "notes": "Build 49: learning with weights (block or hangboard) now judges by the reps you held: all planned reps → a bit more, a set ended early → stays, twice or 2+ reps short → a bit less. Plate rounding no longer counts as «harder than planned». The summary shows the next step in kg."
+ "notes": "Build 50: Help → Learning explains learning with weights (block or hangboard) with pictures."
 }
