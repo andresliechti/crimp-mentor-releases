@@ -1,6 +1,6 @@
 {
- "build": 47,
+ "build": 48,
  "date": "2026-12-04",
  "apk": "https://github.com/andresliechti/crimp-mentor-releases/raw/main/crimp-mentor.apk",
- "notes": "Build 47: Help shows «How the app works» first, «Exercises» below. Both-hands pull drawn upright like the one-hand pull, pull-up with the elbows out, push-up arrows over the back."
+ "notes": "Build 48: «How the app works» with pictures – every topic as short steps (picture + one sentence) in the app's look: zone, plan, warning levels, finger load, learning, tests, summary, Body. About half the text; Body shows your current steps instead of repeating the exercises."
 }
