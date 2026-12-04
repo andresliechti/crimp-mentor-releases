@@ -1,6 +1,6 @@
 {
- "build": 46,
- "date": "2026-12-02",
+ "build": 47,
+ "date": "2026-12-04",
  "apk": "https://github.com/andresliechti/crimp-mentor-releases/raw/main/crimp-mentor.apk",
- "notes": "Build 46: Help built like Settings – two groups (Exercises · How the app works), every topic and exercise a row that opens in place, no swipe cards. New first row «Before you start». All exercise pictures redrawn as chalk on granite: calmer lines, clearer equipment, poses checked step by step."
+ "notes": "Build 47: Help shows «How the app works» first, «Exercises» below. Both-hands pull drawn upright like the one-hand pull, pull-up with the elbows out, push-up arrows over the back."
 }
