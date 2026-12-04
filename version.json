@@ -1,6 +1,6 @@
 {
- "build": 50,
+ "build": 51,
  "date": "2026-12-04",
  "apk": "https://github.com/andresliechti/crimp-mentor-releases/raw/main/crimp-mentor.apk",
- "notes": "Build 50: Help → Learning explains learning with weights (block or hangboard) with pictures."
+ "notes": "Build 51: the reps card in rests no longer squeezes the rows at set 5–6 (capacity left/right): rows keep their height, nothing is cut."
 }
