@@ -1,6 +1,6 @@
 {
- "build": 48,
+ "build": 49,
  "date": "2026-12-04",
  "apk": "https://github.com/andresliechti/crimp-mentor-releases/raw/main/crimp-mentor.apk",
- "notes": "Build 48: «How the app works» with pictures – every topic as short steps (picture + one sentence) in the app's look: zone, plan, warning levels, finger load, learning, tests, summary, Body. About half the text; Body shows your current steps instead of repeating the exercises."
+ "notes": "Build 49: learning with weights (block or hangboard) now judges by the reps you held: all planned reps → a bit more, a set ended early → stays, twice or 2+ reps short → a bit less. Plate rounding no longer counts as «harder than planned». The summary shows the next step in kg."
 }
