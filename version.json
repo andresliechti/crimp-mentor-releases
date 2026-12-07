@@ -1,6 +1,6 @@
 {
- "build": 51,
- "date": "2026-12-04",
- "apk": "https://github.com/andresliechti/crimp-mentor-releases/raw/main/crimp-mentor.apk",
- "notes": "Build 51: the reps card in rests no longer squeezes the rows at set 5–6 (capacity left/right): rows keep their height, nothing is cut."
+  "build": 52,
+  "date": "2026-12-07",
+  "apk": "https://github.com/andresliechti/crimp-mentor-releases/raw/main/crimp-mentor.apk",
+  "notes": "Build 52: the reps card never cuts sets or reps – rows fit what the card really shows in every state (two columns when space is short, e.g. landscape), larger system fonts included; no numbers in the cells any more, the colour shows the time in zone."
 }
