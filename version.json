@@ -1,6 +1,6 @@
 {
-  "build": 52,
-  "date": "2026-12-07",
+  "build": 53,
+  "date": "2026-12-08",
   "apk": "https://github.com/andresliechti/crimp-mentor-releases/raw/main/crimp-mentor.apk",
-  "notes": "Build 52: the reps card never cuts sets or reps – rows fit what the card really shows in every state (two columns when space is short, e.g. landscape), larger system fonts included; no numbers in the cells any more, the colour shows the time in zone."
+  "notes": "Build 53: steadier Bluetooth – the app searches for your device first and keeps looking for 2 minutes, so switching it on is enough; a failed connect is retried once. Each device type keeps its own pairing, and every text names the device you chose. Battery: median of 3 readings at rest, shown in 5 % steps (≈), no false jumps."
 }
