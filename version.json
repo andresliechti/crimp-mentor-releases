@@ -1,6 +1,6 @@
 {
-  "build": 54,
+  "build": 55,
   "date": "2026-12-08",
   "apk": "https://github.com/andresliechti/crimp-mentor-releases/raw/main/crimp-mentor.apk",
-  "notes": "Build 54: stability – sessions are never dropped any more (the history kept only the newest 200, and a full phone storage lost new sessions silently; long histories now overflow safely into a bigger store). Today moves on at midnight and when the app comes back the next day. Android back works in Help, Settings and sheets. Errors are kept in the backup file. Code tidied."
+  "notes": "Build 55: a clean first start – a new install has one empty profile and a short guided set-up (name and body weight, device and pairing, edge, max, first block), every step can be skipped. Your installed app keeps everything as it is. Today shows «no max yet» instead of example values."
 }
