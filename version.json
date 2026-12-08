@@ -1,6 +1,6 @@
 {
-  "build": 57,
-  "date": "2026-12-08",
+  "build": 58,
+  "date": "2026-12-09",
   "apk": "https://github.com/andresliechti/crimp-mentor-releases/raw/main/crimp-mentor.apk",
-  "notes": "Build 57: Help → Programmes – every programme explained with pictures: where the loads come from, warm-up, capacity, max pulls, strength 5:3, power endurance and rehab – how the load is worked out, why, and what to expect."
+  "notes": "Build 58: in rests the ring and the time keep their full size – the reps card no longer grows with many sets, the cells get smaller instead (two columns when needed). Bluetooth: the search also finds the Tindeq by name, and a short connection log goes into the backup file."
 }
