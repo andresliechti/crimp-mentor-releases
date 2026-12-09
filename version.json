@@ -1,6 +1,6 @@
 {
-  "build": 58,
+  "build": 59,
   "date": "2026-12-09",
   "apk": "https://github.com/andresliechti/crimp-mentor-releases/raw/main/crimp-mentor.apk",
-  "notes": "Build 58: in rests the ring and the time keep their full size – the reps card no longer grows with many sets, the cells get smaller instead (two columns when needed). Bluetooth: the search also finds the Tindeq by name, and a short connection log goes into the backup file."
+  "notes": "Build 59: faster automatic Tindeq connection – one search round now takes about 15 s instead of 32 s, so the app picks up the Tindeq soon after you switch it on. Connection attempts are logged in the backup."
 }
