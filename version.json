@@ -1,6 +1,6 @@
 {
-  "build": 59,
+  "build": 60,
   "date": "2026-12-09",
   "apk": "https://github.com/andresliechti/crimp-mentor-releases/raw/main/crimp-mentor.apk",
-  "notes": "Build 59: faster automatic Tindeq connection – one search round now takes about 15 s instead of 32 s, so the app picks up the Tindeq soon after you switch it on. Connection attempts are logged in the backup."
+  "notes": "Build 60: the Bluetooth log in the backup now keeps several days instead of only the last few connection attempts."
 }
