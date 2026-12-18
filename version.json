@@ -1,6 +1,6 @@
 {
-  "build": 62,
+  "build": 63,
   "date": "2026-12-18",
   "apk": "https://github.com/andresliechti/crimp-mentor-releases/raw/main/crimp-mentor.apk",
-  "notes": "Build 62: capacity keeps learning when you only change the %. The % you trained becomes the starting point for next week (up to ≈ 95 % of your critical force)."
+  "notes": "Build 63: every session now stores how long it took (and how long it was paused) – for the coming «What works» page."
 }
