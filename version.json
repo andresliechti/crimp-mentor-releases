@@ -1,6 +1,6 @@
 {
-  "build": 61,
-  "date": "2026-12-17",
+  "build": 62,
+  "date": "2026-12-18",
   "apk": "https://github.com/andresliechti/crimp-mentor-releases/raw/main/crimp-mentor.apk",
-  "notes": "Build 61: your training data is now stored twice and the app always starts with the newer copy, so a session is not lost if the app is closed right after saving. The plan warns when the max test and the CF test are on the same day or next to each other."
+  "notes": "Build 62: capacity keeps learning when you only change the %. The % you trained becomes the starting point for next week (up to ≈ 95 % of your critical force)."
 }
