@@ -1,6 +1,6 @@
 {
-  "build": 63,
-  "date": "2026-12-18",
+  "build": 64,
+  "date": "2026-12-22",
   "apk": "https://github.com/andresliechti/crimp-mentor-releases/raw/main/crimp-mentor.apk",
-  "notes": "Build 63: every session now stores how long it took (and how long it was paused) – for the coming «What works» page."
+  "notes": "Build 64: the Tindeq connects directly without searching first – a few seconds faster."
 }
