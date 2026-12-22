@@ -1,6 +1,6 @@
 {
-  "build": 64,
+  "build": 65,
   "date": "2026-12-22",
   "apk": "https://github.com/andresliechti/crimp-mentor-releases/raw/main/crimp-mentor.apk",
-  "notes": "Build 64: the Tindeq connects directly without searching first – a few seconds faster."
+  "notes": "Build 65: safer data. A lost Tindeq pauses the session; an interrupted session can be saved after a restart; stopped tests no longer change your max or critical force; «Mark invalid» also undoes the learning step; values out of range are refused with a message; sync and backups merge instead of overwriting; Max pulls is shown everywhere on strength days; a warning when two hard sessions fall on one day."
 }
