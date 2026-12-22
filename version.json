@@ -1,6 +1,6 @@
 {
-  "build": 66,
+  "build": 67,
   "date": "2026-12-22",
   "apk": "https://github.com/andresliechti/crimp-mentor-releases/raw/main/crimp-mentor.apk",
-  "notes": "Build 66: leaner and factual. No rewards (carabiner, records, verdict words), no voice sayings (facts and counts only), no share image, practice mode, load-jump card, grade guess or overlay curves. Start without waiting, two rope patterns, two zone sounds, one zone colour choice, backup Save · Load. Clearer warnings and details."
+  "notes": "Build 67: any profile except the active one can now be deleted, also the first one in the list."
 }
