@@ -1,6 +1,6 @@
 {
-  "build": 67,
-  "date": "2026-12-22",
+  "build": 68,
+  "date": "2026-12-23",
   "apk": "https://github.com/andresliechti/crimp-mentor-releases/raw/main/crimp-mentor.apk",
-  "notes": "Build 67: any profile except the active one can now be deleted, also the first one in the list."
+  "notes": "Build 68: deleted profiles stay deleted. Profiles that had come back are removed again."
 }
