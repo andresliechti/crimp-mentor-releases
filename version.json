@@ -1,6 +1,6 @@
 {
-  "build": 72,
+  "build": 73,
   "date": "2026-12-23",
   "apk": "https://github.com/andresliechti/crimp-mentor-releases/raw/main/crimp-mentor.apk",
-  "notes": "Build 72: Today shows the kilos first. One row says why when the load changed. START opens one small sheet: edge, zero check, signals, fingers. The answer starts. When everything is ready and the question was answered today, training starts at once. Settings: 8 short rows, the rest under Advanced. Your own choices stay as they are. Rehab programmes sit at the end of the list. Strength day is now in the plan settings, RFD options in the RFD test. Fewer text sizes, better contrast in light mode."
+  "notes": "Build 73: Help and Settings now look the same: joined rows, the title stays in place when a row opens. Training with a block or a hangboard: the chip says so, no zone nobody measured, the held weight with minus and plus, a clear «Done» at the end. Not warmed up yet? The ready sheet offers the warm-up first, then your programme goes on by itself. Today says what you did. The climbing question is one line. New profiles: set-up in four short steps and no plan until you make one."
 }
