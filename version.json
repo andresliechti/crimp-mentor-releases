@@ -1,6 +1,6 @@
 {
-  "build": 70,
+  "build": 71,
   "date": "2026-12-23",
   "apk": "https://github.com/andresliechti/crimp-mentor-releases/raw/main/crimp-mentor.apk",
-  "notes": "Build 70: one Back at the top left on every page. Swipe right = back, swipe down = close a sheet, swipe the week in Plan = other week (never during training). Every page keeps its scroll position. Back in the block wizard goes one step back, in the rest after the warm-up it asks first."
+  "notes": "Build 71: New training view: ring, bar and buttons stay at the same place in every state, programme and direction. Target in kg before the pull; max pulls show the kilos that count and a mark for your max. New tones: rising = pull more, two short falling = ease off, silence = in the zone, click = time. Hints also in strength and warm-up. One button for sound, vibration or silent. The voice names the hand of the last set. Gone: number view, upright bar, header during training."
 }
