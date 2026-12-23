@@ -1,6 +1,6 @@
 {
-  "build": 71,
+  "build": 72,
   "date": "2026-12-23",
   "apk": "https://github.com/andresliechti/crimp-mentor-releases/raw/main/crimp-mentor.apk",
-  "notes": "Build 71: New training view: ring, bar and buttons stay at the same place in every state, programme and direction. Target in kg before the pull; max pulls show the kilos that count and a mark for your max. New tones: rising = pull more, two short falling = ease off, silence = in the zone, click = time. Hints also in strength and warm-up. One button for sound, vibration or silent. The voice names the hand of the last set. Gone: number view, upright bar, header during training."
+  "notes": "Build 72: Today shows the kilos first. One row says why when the load changed. START opens one small sheet: edge, zero check, signals, fingers. The answer starts. When everything is ready and the question was answered today, training starts at once. Settings: 8 short rows, the rest under Advanced. Your own choices stay as they are. Rehab programmes sit at the end of the list. Strength day is now in the plan settings, RFD options in the RFD test. Fewer text sizes, better contrast in light mode."
 }
