@@ -1,6 +1,6 @@
 {
-  "build": 68,
+  "build": 69,
   "date": "2026-12-23",
   "apk": "https://github.com/andresliechti/crimp-mentor-releases/raw/main/crimp-mentor.apk",
-  "notes": "Build 68: deleted profiles stay deleted. Profiles that had come back are removed again."
+  "notes": "Build 69: START works again after «Skip today». A double tap on Stop no longer ends a session. The app pauses when it goes to the background. One mute for all programmes. Tolerance, learning steps and sound are in the backup. The arrow More / Less is visible again."
 }
