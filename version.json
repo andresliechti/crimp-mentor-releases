@@ -1,6 +1,6 @@
 {
-  "build": 73,
-  "date": "2026-12-23",
-  "apk": "https://github.com/andresliechti/crimp-mentor-releases/raw/main/crimp-mentor.apk",
-  "notes": "Build 73: Help and Settings now look the same: joined rows, the title stays in place when a row opens. Training with a block or a hangboard: the chip says so, no zone nobody measured, the held weight with minus and plus, a clear «Done» at the end. Not warmed up yet? The ready sheet offers the warm-up first, then your programme goes on by itself. Today says what you did. The climbing question is one line. New profiles: set-up in four short steps and no plan until you make one."
+ "build": 74,
+ "date": "2026-12-24",
+ "apk": "https://github.com/andresliechti/crimp-mentor-releases/raw/main/crimp-mentor.apk",
+ "notes": "Build 74: Plan: the day sheet now works on the days you really see, also after moving a session. Undo keeps your climbing entries. «From this week on» changes only what you tap. Body: pull-ups go up by about 2 kg, the app goes on from the weight you really used, loads after the Body test are closer to your maximum, the get-up tells kettlebell and dumbbell apart. Block overview opens at the current week, the calendar opens the training of the day, back from a programme returns to Plan."
 }
