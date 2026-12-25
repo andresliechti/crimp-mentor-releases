@@ -1,6 +1,6 @@
 {
- "build": 74,
- "date": "2026-12-24",
+ "build": 75,
+ "date": "2026-12-25",
  "apk": "https://github.com/andresliechti/crimp-mentor-releases/raw/main/crimp-mentor.apk",
- "notes": "Build 74: Plan: the day sheet now works on the days you really see, also after moving a session. Undo keeps your climbing entries. «From this week on» changes only what you tap. Body: pull-ups go up by about 2 kg, the app goes on from the weight you really used, loads after the Body test are closer to your maximum, the get-up tells kettlebell and dumbbell apart. Block overview opens at the current week, the calendar opens the training of the day, back from a programme returns to Plan."
+ "notes": "Build 75: Plan: one row per session, details when you tap the day. The next block is in sight, missed sessions can be moved, every change can be undone at once. Pause, change and delete keep the other blocks as they are. Today shows the second session of the day and offers a missed one. History shows kilos; tap a value for its curve and tests. Demo runs are no longer saved. Tindeq: searches in two ways, tries a failed connection again and writes down the reason. Help: connecting, moving sessions, short forms."
 }
