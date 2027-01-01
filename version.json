@@ -1,6 +1,6 @@
 {
- "build": 75,
- "date": "2026-12-25",
+ "build": 76,
+ "date": "2027-01-01",
  "apk": "https://github.com/andresliechti/crimp-mentor-releases/raw/main/crimp-mentor.apk",
- "notes": "Build 75: Plan: one row per session, details when you tap the day. The next block is in sight, missed sessions can be moved, every change can be undone at once. Pause, change and delete keep the other blocks as they are. Today shows the second session of the day and offers a missed one. History shows kilos; tap a value for its curve and tests. Demo runs are no longer saved. Tindeq: searches in two ways, tries a failed connection again and writes down the reason. Help: connecting, moving sessions, short forms."
+ "notes": "Build 76: Capacity: after a new CF test the load no longer falls below the last one you held cleanly, up to about 95 % of the new CF. The reason is on Today. Sync: the connection log and app errors go to your data repository."
 }
